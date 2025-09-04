@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "299769302643",
+    "project_id": "crudadi016",
+    "storage_bucket": "crudadi016.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299769302643:android:3c5ab74828c74dc1bf6406",
+        "android_client_info": {
+          "package_name": "com.example.flutterlist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTYkGAAR-3V1BjeIs5niUuUQpFbkUU9fQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
